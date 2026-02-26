@@ -1,0 +1,581 @@
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\GESTION_SALLE_SPORT.exe.config
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\GESTION_SALLE_SPORT.exe
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\GESTION_SALLE_SPORT.pdb
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Form1.resources
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Properties.Resources.resources
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.csproj.GenerateResource.Cache
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.exe
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.pdb
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmAbonne.resources
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmUtilisateur.resources
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmAbonnement.resources
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmPaiement.resources
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmCoursCollectifs.resources
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmFacture.resources
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmInscriptionCours.resources
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmLogin.resources
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\Guna.UI2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmAdmin.resources
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmAgentCaissier.resources
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Charts.v15.2.Core.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Data.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Office.v15.2.Core.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.PivotGrid.v15.2.Core.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Printing.v15.2.Core.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.RichEdit.v15.2.Core.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Sparkline.v15.2.Core.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Utils.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Utils.v15.2.UI.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraEditors.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraGauges.v15.2.Core.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraPrinting.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraReports.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Pdf.v15.2.Core.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Pdf.v15.2.Drawing.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraBars.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraTreeList.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraRichEdit.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraLayout.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.DataAccess.v15.2.UI.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.DataAccess.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.Extensions.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraPivotGrid.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraNavBar.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.CodeParser.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraGrid.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Xpo.v15.2.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Data.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Office.v15.2.Core.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.PivotGrid.v15.2.Core.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Printing.v15.2.Core.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.RichEdit.v15.2.Core.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Sparkline.v15.2.Core.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Utils.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Utils.v15.2.UI.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraEditors.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraGauges.v15.2.Core.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraPrinting.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraReports.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Pdf.v15.2.Core.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Pdf.v15.2.Drawing.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraBars.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraTreeList.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraRichEdit.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraLayout.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.DataAccess.v15.2.UI.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.DataAccess.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraPivotGrid.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraNavBar.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraGrid.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Xpo.v15.2.xml
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Data.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Data.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Data.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Data.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Utils.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Utils.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Utils.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Utils.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Rapports.RptFacture.resources
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.exe.licenses
+C:\Users\AMANI\Documents\Visual Studio 2015\Projects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.csprojResolveAssemblyReference.cache
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\GESTION_SALLE_SPORT.exe.config
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.exe
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.pdb
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\GESTION_SALLE_SPORT.exe
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\GESTION_SALLE_SPORT.pdb
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Charts.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Data.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.DataAccess.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Office.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.PivotGrid.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Printing.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.RichEdit.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Sparkline.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Utils.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Utils.v15.2.UI.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Xpo.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraEditors.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraGauges.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraPrinting.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraReports.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\Guna.UI2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.CodeParser.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Pdf.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Pdf.v15.2.Drawing.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraBars.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraTreeList.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraRichEdit.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraLayout.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.DataAccess.v15.2.UI.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.Extensions.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraPivotGrid.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraNavBar.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraGrid.v15.2.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Data.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.DataAccess.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Office.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.PivotGrid.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Printing.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.RichEdit.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Sparkline.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Utils.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Utils.v15.2.UI.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Xpo.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraEditors.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraGauges.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraPrinting.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraReports.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Pdf.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Pdf.v15.2.Drawing.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraBars.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraTreeList.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraRichEdit.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraLayout.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.DataAccess.v15.2.UI.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraPivotGrid.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraNavBar.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraGrid.v15.2.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.xml
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Data.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Data.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Data.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Data.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Utils.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Utils.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Utils.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Utils.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Form1.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmAbonne.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmAbonnement.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmAdmin.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmAgentCaissier.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmCoursCollectifs.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmFacture.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmInscriptionCours.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmLogin.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmPaiement.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmUtilisateur.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Properties.Resources.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Rapports.RptFacture.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.csproj.GenerateResource.Cache
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.exe.licenses
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Rapports.RptListeAbonnement.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmRapportAbonne.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Rapports.RptListePaiement.resources
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.csprojResolveAssemblyReference.cache
+C:\Users\AMANI\3D Objects\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Rapports.RptAbonnes.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\GESTION_SALLE_SPORT.exe.config
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.exe
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.pdb
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\GESTION_SALLE_SPORT.exe
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\GESTION_SALLE_SPORT.pdb
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Charts.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Data.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.DataAccess.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Office.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.PivotGrid.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Printing.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.RichEdit.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Sparkline.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Utils.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Utils.v15.2.UI.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Xpo.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraEditors.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraGauges.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraPrinting.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraReports.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\Guna.Charts.WinForms.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\Guna.UI2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.CodeParser.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Pdf.v15.2.Core.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Pdf.v15.2.Drawing.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraBars.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraTreeList.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraRichEdit.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraLayout.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.DataAccess.v15.2.UI.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.Extensions.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraPivotGrid.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraNavBar.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraGrid.v15.2.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Data.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.DataAccess.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Office.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.PivotGrid.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Printing.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.RichEdit.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Sparkline.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Utils.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Utils.v15.2.UI.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Xpo.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraEditors.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraGauges.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraPrinting.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraReports.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraReports.v15.2.Extensions.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\Guna.Charts.WinForms.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Pdf.v15.2.Core.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.Pdf.v15.2.Drawing.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraBars.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraTreeList.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraRichEdit.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraVerticalGrid.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraLayout.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.DataAccess.v15.2.UI.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraPivotGrid.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraNavBar.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraGrid.v15.2.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\DevExpress.XtraCharts.v15.2.Wizard.xml
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Data.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Data.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Data.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Data.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.DataAccess.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Office.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.PivotGrid.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Printing.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.RichEdit.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Sparkline.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Utils.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Utils.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Utils.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Utils.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Utils.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Xpo.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraCharts.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraEditors.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraGauges.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraPrinting.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraReports.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraReports.v15.2.Extensions.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.Pdf.v15.2.Core.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraBars.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraTreeList.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraRichEdit.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraVerticalGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraLayout.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.DataAccess.v15.2.UI.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraPivotGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraNavBar.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraGrid.v15.2.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\de\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\es\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ja\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\bin\Debug\ru\DevExpress.XtraCharts.v15.2.Wizard.resources.dll
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.csprojResolveAssemblyReference.cache
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Form1.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmAbonne.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmAbonnement.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmAdmin.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmAgentCaissier.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmCoursCollectifs.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmFacture.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmInscriptionCours.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmLogin.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmPaiement.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmRapportAbonne.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Formulaires.FrmUtilisateur.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Properties.Resources.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Rapports.RptAbonnes.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Rapports.RptFacture.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Rapports.RptListeAbonnement.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.Rapports.RptListePaiement.resources
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.csproj.GenerateResource.Cache
+C:\Users\AMANI\3D Objects\EXAMEN DESIGN PATTTERN FINI\GESTION_SALLE_SPORT\GESTION_SALLE_SPORT\obj\Debug\GESTION_SALLE_SPORT.exe.licenses
